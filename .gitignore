@@ -1,0 +1,12 @@
+# Maven
+target/
+.mvn/
+
+# IntelliJ IDEA
+.idea/
+
+# macOS
+.DS_Store
+
+# DynamoDB Local
+dynamodb-local-metadata.json
